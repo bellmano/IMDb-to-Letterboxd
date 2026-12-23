@@ -10,9 +10,9 @@
   },
   "devDependencies": {
     "@vitest/coverage-istanbul": "^5.1.2",
-    "jsdom": "^31.2.0",
+    "jsdom": "^31.3.0",
     "vitest": "^5.1.0",
-    "prettier": "^3.10.2"
+    "prettier": "^3.10.3"
   },
   "overrides": {
     "argparse": "^2.0.1"
